@@ -6,12 +6,12 @@ _This is an implied step in the implementation process._
 ## Pre-Requisites
 
 * Your ServiceNow URL
-* * This is the ServiceNow Instance URL The handler uses the ServiceNow Glide API to create the incident. I recommend that users create an account on [https://developer.servicenow.com/](https://developer.servicenow.com/) to begin integration testing/development.
-* * In the handler edit all occurrences of `$url = 'https://<snowurl>/api/now/table/incident';` replacing <snowurl> with the correct value.
+ * This is the ServiceNow Instance URL The handler uses the ServiceNow Glide API to create the incident. I recommend that users create an account on [https://developer.servicenow.com/](https://developer.servicenow.com/) to begin integration testing/development.
+ * In the handler edit all occurrences of `$url = 'https://<snowurl>/api/now/table/incident';` replacing <snowurl> with the correct value.
 
 *ServiceNow Credentials
-* * In the handler edit all occurrences of `$uname = "<snowusername>";` and `$upass = "<snowpassword>";` replacing `<snowusername>` and `<snowpassword>` with the correct values.
+ * In the handler edit all occurrences of `$uname = "<snowusername>";` and `$upass = "<snowpassword>";` replacing `<snowusername>` and `<snowpassword>` with the correct values.
 
 *Nagios MySQL Credentials
-* * In the handler all mysql credential as those of the default NagiosXI install. 
-* * Update all instances of `$link = mysqli_connect("<hostname/localhost>", "root", "nagiosxi", "nagios");` with any changes needed for your environment.
+ * In the handler all mysql credential as those of the default NagiosXI install. 
+ * Update all instances of `$link = mysqli_connect("<hostname/localhost>", "root", "nagiosxi", "nagios");` with any changes needed for your environment.
