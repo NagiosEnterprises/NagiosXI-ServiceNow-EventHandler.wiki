@@ -11,6 +11,7 @@ The handler parses the service name adding the extracted data to the $meta['serv
 * $meta['serviceinfo']['class'] = strtolower($class);
 * $meta['serviceinfo']['category'] = strtolower($category);
 * $meta['serviceinfo']['desc'] = strtolower($desc);
-` 
+`
+ 
 **Service Names not following this naming convention will not return the desired effect**
 
