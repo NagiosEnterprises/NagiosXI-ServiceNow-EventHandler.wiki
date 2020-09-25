@@ -1,5 +1,5 @@
 ## And then A Miracle Happens 
-_Hopefully I quoted the line from [Tobias Oetiker's](https://github.com/oetiker) [MRTG](https://github.com/oetiker/mrtg) make file correctly. While it may not be verbatim the spirit of the message I received have traveled with me since the backrooms of the ISP I was working for at the time._
+_Hopefully I quoted the line from [Tobias Oetiker's](https://github.com/oetiker) [MRTG](https://github.com/oetiker/mrtg) make file correctly. While it may not be verbatim the spirit of the message I received has traveled with me since the backroom of the ISP I was working for the day I read it._
 _This is an implied step in the implementation process._
 
  
