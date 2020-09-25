@@ -15,3 +15,12 @@ _This is an implied step in the implementation process._
 **Nagios MySQL Credentials**
  * In the handler all mysql credential as those of the default NagiosXI install. 
  * Update all instances of `$link = mysqli_connect("<hostname/localhost>", "root", "nagiosxi", "nagios");` with any changes needed for your environment.
+
+## Configure the Handler on NagiosXI Server
+1. Upload the handler to the `/usr/local/nagios/libexec` directory
+2. `chmod +x nagiosxi-snow-hander.php`
+3. chown the script to `nagios:nagios`
+4. Enable needed macros within NagiosXI
+5. Create the nagiosxi-snow-handler command in NagiosXI
+
+`/usr/bin/php /usr/local/nagios/libexec/nagiosxi-snow-handler.php --handler-type=service --host="$HOSTNAME$" --service="$SERVICEDESC$" --hostaddress="$HOSTADDRESS$" --hoststate=$HOSTSTATE$ --hoststateid=$HOSTSTATEID$ --hosteventid=$HOSTEVENTID$ --hostproblemid=$HOSTPROBLEMID$ --servicestate=$SERVICESTATE$ --servicestateid=$SERVICESTATEID$ --lastservicestate=$LASTSERVICESTATE$ --lastservicestateid=$LASTSERVICESTATEID$ --lastserviceeventid=$LASTSERVICEEVENTID$ --lastserviceproblemid=$LASTSERVICEPROBLEMID$ --servicestatetype=$SERVICESTATETYPE$ --currentattempt=$SERVICEATTEMPT$ --maxattempts=$MAXSERVICEATTEMPTS$ --serviceeventid=$SERVICEEVENTID$ --serviceproblemid=$SERVICEPROBLEMID$ --serviceoutput="$SERVICEOUTPUT$" --longserviceoutput="$LONGSERVICEOUTPUT$" --servicedowntime=$SERVICEDOWNTIME$`
